@@ -13,13 +13,13 @@ To create orthographic view of given 3D model
 ## PROCEDURE:
 <img width="946" height="613" alt="Screenshot 2026-12-04 154502" src="https://github.com/user-attachments/assets/96bf1728-ca63-4530-9fc4-225937a9e70d" />
 
-Draw a square of 30 × 30 units using the RECTANGLE command.
-Mark the centre point of the square using diagonal construction lines.
-Create four small squares of 2 × 2 units at the four corners.
-Select the EXTRUDE command and extrude the tabletop to the required thickness.
-Create four vertical legs at the four corners of the tabletop.
-Use the EXTRUDE command to give the legs the required height.
-Adjust the dimensions and position of the legs
+* Draw a square of 30 × 30 units using the RECTANGLE command.
+* Mark the centre point of the square using diagonal construction lines.
+* Create four small squares of 2 × 2 units at the four corners.
+* Select the EXTRUDE command and extrude the tabletop to the required thickness.
+* Create four vertical legs at the four corners of the tabletop.
+* Use the EXTRUDE command to give the legs the required height.
+* Adjust the dimensions and position of the legs
 ## INPUT
 ![image](https://user-images.githubusercontent.com/113594316/199412055-fa1f658d-65f4-42c2-9c3c-78c93512e905.png)
 
