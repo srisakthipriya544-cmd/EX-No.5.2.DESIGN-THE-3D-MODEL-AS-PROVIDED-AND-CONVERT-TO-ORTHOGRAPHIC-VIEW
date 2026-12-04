@@ -21,10 +21,11 @@ To create orthographic view of given 3D model
 * Use the EXTRUDE command to give the legs the required height.
 * Adjust the dimensions and position of the legs
 ## INPUT
-![image](https://user-images.githubusercontent.com/113594316/199412055-fa1f658d-65f4-42c2-9c3c-78c93512e905.png)
+<img width="910" height="813" alt="Screenshot 2026-12-04 154445" src="https://github.com/user-attachments/assets/2017ab5a-ca46-4365-bd8c-0db7102a57cf" />
+
 
 ## OUTPUT
-<img width="910" height="813" alt="Screenshot 2026-12-04 154445" src="https://github.com/user-attachments/assets/2017ab5a-ca46-4365-bd8c-0db7102a57cf" />
+<img width="853" height="606" alt="Screenshot 2026-12-03 223956" src="https://github.com/user-attachments/assets/169c40c4-7ac2-4248-82a3-bccfdb01c923" />
 
 
 ## RESULT:
